@@ -5,6 +5,14 @@ For the blur effect, we implemented the next algorithm, this algorithm is stored
 
 NOTE: The function **matrixBlurring* is called 3 times for each color (red, blue, green), for each call the vector used as a parameter have only the information of its corresponding color.
 
+```c
+ for(int i = 0; i < width*height; i++){
+      blurredBlue[i] = matrixBlurring(originalBlue, width, height, blurringLevel, i);
+      blurredRed[i] = matrixBlurring(originalRed, width, height, blurringLevel, i);
+      blurredGreen[i] = matrixBlurring(originalGreen, width, height, blurringLevel, i);
+   }
+```
+
 * The width and height values of the input images.
 
 * The "blurring level" for the image. This parameter indicates the size of the matrix that we are going to use to make the blur effect. The size of the matrix is indicated with the formula:
