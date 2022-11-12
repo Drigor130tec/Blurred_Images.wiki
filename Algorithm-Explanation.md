@@ -12,7 +12,7 @@ NOTE: The function **matrixBlurring* is called 3 times for each color (red, blue
 
 So, a level 1 of blurring will create a 3x3 size matrix, a level 2 will create a 5x5 size matrix and so on consecutively.
 
-* Position. This parameter indicates the index of the pixel we want to blur, the index is extracetd from the iterator of a for loop which traverses the vector of the bits of each of the 3 colors.
+* Position. This parameter indicates the index of the pixel we want to blur, the index is extracted from the iterator of a for loop which traverses the vector of the bits of each of the 3 colors.
 
 ## Algorithm Operation
 The blur effect consists of the mean of the adjacent elements of the pixel we want the blur. To determine if all elements ot the matrix are inside of the image we create some variables, this are **pivot**, **row** and **pixel**.
