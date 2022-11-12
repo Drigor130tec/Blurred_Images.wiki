@@ -64,5 +64,26 @@ The function return the value of the mean of each pixel, the mean is a summation
 
 **#matrixElements = ((2 * blurringLevel) +1) ^ 2**
 
+```c
+   mean = mean / (pow((2 * blurringLevel + 1),2));
+
+   return mean;
+```
+This whole process is made for each pixel of the 3 color vector, after the function return the mean of every color the next for cycle place the means in the correct order so the blurred image is created.
+```c
+//New Image
+   j = 0;
+   for(int i = 0; i < width*height*3; i += 3){
+      arr_blurred[i] = blurredBlue[j];
+      arr_blurred[i + 1] = blurredGreen[j];
+      arr_blurred[i + 2] = blurredRed[j];
+      j++;
+   }
+
+   for(int i = 0; i < width*height*3; i++){
+      fputc(arr_blurred [i], outputImage);
+   } 
+```
+
 
 
